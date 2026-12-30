@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>[店铺代号] 47周周报 v10</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; padding:0; background:#fff; font-family:"Segoe UI","Microsoft YaHei","SimHei",sans-serif; color:#111; }
+  .wrap { width:1149px; }
+  table { width:1149px; border-collapse:collapse; font-size:18px; table-layout:fixed; }
+  col.c0 { width:92px; } col.c1 { width:130px; } col.cx { width:132.4px; }
+  td { border:1px solid #222; padding:4px 3px; text-align:center; height:47px; vertical-align:middle; background:#fff; }
+  .title td { font-size:26px; font-weight:bold; height:54px; border-bottom:1px solid #222; }
+  .red { color:#e00; font-weight:bold; }
+  .section td { background:#fff; font-weight:bold; font-size:21px; height:38px; }
+  .idx { font-weight:bold; font-size:19px; }
+  .lbl { font-weight:bold; font-size:19px; }
+  .k { font-size:18px; font-weight:bold; }
+  .hdr { font-weight:bold; font-size:18px; }
+  .val { font-size:17px; }
+  .fill { background:#fdeaea; }
+  .fillred { background:#fdeaea; color:#e00; font-weight:bold; font-size:17px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<table>
+<colgroup>
+  <col class="c0"><col class="c1">
+  <col class="cx"><col class="cx"><col class="cx"><col class="cx"><col class="cx"><col class="cx"><col class="cx">
+</colgroup>
+
+<tr class="title">
+  <td><span class="red">{{week_no}}</span></td>
+  <td colspan="3">[店铺名称]</td>
+  <td><span class="red">{{data_week_no}}</span></td>
+  <td colspan="4">周工作总结汇报</td>
+</tr>
+<tr class="section"><td colspan="9">上周总结</td></tr>
+
+<!-- 第一处填充：序号1跨两行，整两行粉底 -->
+<tr>
+  <td class="idx fill" rowspan="2">1</td>
+  <td class="k fill">上周目标:</td><td class="val fill">{{week_target}}</td>
+  <td class="k fill">实际完成:</td><td class="val fill">{{actual}}</td>
+  <td class="k fill">周达成率:</td><td class="fillred" colspan="3">{{week_rate}}</td>
+</tr>
+<tr>
+  <td class="k fill">月度目标:</td><td class="val fill">{{month_target}}</td>
+  <td class="k fill">累计完成:</td><td class="val fill">{{mtd}}</td>
+  <td class="k fill">月达成率:</td><td class="fillred" colspan="3">{{month_rate}}</td>
+</tr>
+
+<!-- 第二栏 -->
+<tr>
+  <td class="idx" rowspan="3">2</td>
+  <td class="lbl" rowspan="3">店铺爆款分析</td>
+  <td class="hdr">产品型号</td><td class="hdr">访问量</td><td class="hdr">销售额</td><td class="hdr">销量</td><td class="hdr">转化率</td><td class="hdr">点击率</td><td class="hdr">&nbsp;</td>
+</tr>
+<tr><td class="val">{{hot1_model}}</td><td class="val">{{hot1_visitors}}</td><td class="val">{{hot1_sales}}</td><td class="val">{{hot1_units}}</td><td class="val">{{hot1_cvr}}</td><td class="val">{{hot1_ctr}}</td><td class="val">&nbsp;</td></tr>
+<tr><td class="val">{{hot2_model}}</td><td class="val">{{hot2_visitors}}</td><td class="val">{{hot2_sales}}</td><td class="val">{{hot2_units}}</td><td class="val">{{hot2_cvr}}</td><td class="val">{{hot2_ctr}}</td><td class="val">&nbsp;</td></tr>
+
+<!-- 第三栏 -->
+<tr>
+  <td class="idx" rowspan="3">3</td>
+  <td class="lbl" rowspan="3">付费推广分析</td>
+  <td class="hdr">产品型号</td><td class="hdr">曝光量</td><td class="hdr">点击率</td><td class="hdr">花费</td><td class="hdr">投产比</td><td class="hdr">&nbsp;</td><td class="hdr">&nbsp;</td>
+</tr>
+<tr><td class="val">{{ad1_model}}</td><td class="val">{{ad1_impr}}</td><td class="val">{{ad1_ctr}}</td><td class="val">{{ad1_cost}}</td><td class="val">{{ad1_roas}}</td><td class="val">&nbsp;</td><td class="val">&nbsp;</td></tr>
+<tr><td class="val">{{ad2_model}}</td><td class="val">{{ad2_impr}}</td><td class="val">{{ad2_ctr}}</td><td class="val">{{ad2_cost}}</td><td class="val">{{ad2_roas}}</td><td class="val">&nbsp;</td><td class="val">&nbsp;</td></tr>
+
+<!-- 第四栏：仅47周广告占比格粉底 -->
+<tr>
+  <td class="idx" rowspan="3">4</td>
+  <td class="lbl" rowspan="3">全店销售额对比</td>
+  <td class="hdr">周</td><td class="hdr">访客数</td><td class="hdr">销售额</td><td class="hdr">订单数</td><td class="hdr">访问量加购率</td><td class="hdr">转化率</td><td class="hdr">广告占比</td>
+</tr>
+<tr><td class="val red">{{prev_week}}</td><td class="val">{{prev_visitors}}</td><td class="val">{{prev_sales}}</td><td class="val">{{prev_orders}}</td><td class="val">{{prev_atc}}</td><td class="val">{{prev_cvr}}</td><td class="val">{{prev_ad_ratio}}</td></tr>
+<tr><td class="val red">{{data_week_no}}</td><td class="val">{{cur_visitors}}</td><td class="val">{{cur_sales}}</td><td class="val">{{cur_orders}}</td><td class="val">{{cur_atc}}</td><td class="val">{{cur_cvr}}</td><td class="fillred">{{cur_ad_ratio}}</td></tr>
+
+<tr>
+  <td class="idx">5</td><td class="lbl">总结</td>
+  <td colspan="7" style="text-align:left;font-size:15px;line-height:1.6;padding:6px 10px;">{{summary}}</td>
+</tr>
+
+<tr class="section"><td colspan="9">本周计划</td></tr>
+<!-- 第二处填充：序号1整行粉底 -->
+<tr>
+  <td class="idx fill">1</td>
+  <td class="lbl fill">本周目标销售额</td>
+  <td class="fillred" colspan="7">{{week_target}}</td>
+</tr>
+<tr>
+  <td class="idx" rowspan="4">2</td>
+  <td class="lbl" rowspan="2">爆款规划</td>
+  <td class="hdr">产品型号</td><td class="hdr" colspan="3">日均出单规划</td><td class="hdr" colspan="3">计划想法要怎么打？</td>
+</tr>
+<tr><td class="val">&nbsp;</td><td class="val" colspan="3">&nbsp;</td><td class="val" colspan="3">&nbsp;</td></tr>
+<tr><td class="lbl" rowspan="2">新品推广情况</td><td class="val">&nbsp;</td><td class="val" colspan="3">&nbsp;</td><td class="val" colspan="3">&nbsp;</td></tr>
+<tr><td class="val">&nbsp;</td><td class="val" colspan="3">&nbsp;</td><td class="val" colspan="3">&nbsp;</td></tr>
+<tr>
+  <td class="idx">3</td><td class="lbl">推广思路</td>
+  <td colspan="7" style="text-align:left;font-size:15px;line-height:1.7;padding:6px 10px;">{{promo}}</td>
+</tr>
+</table>
+</div>
+</body>
+</html>

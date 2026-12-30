@@ -1,0 +1,17 @@
+{
+  "_note": "2026-11-23 实跑样例，数据日 22-11-2026。字段值为店铺浏览器后台原始读数（VN 格式字符串或整数）。",
+  "store": {
+    "orders": "57",
+    "cancelled_orders": "6",
+    "returned_orders": "0",
+    "sales": "₫18.211.537",
+    "cancelled_sales": "₫2.053.998",
+    "returned_sales": "₫0",
+    "hot_models": ["F5Pro", "样品D"]
+  },
+  "live": {
+    "orders": "6",
+    "sales": "1.773.999₫",
+    "hot_models": ["样品D", "F5Pro"]
+  }
+}
